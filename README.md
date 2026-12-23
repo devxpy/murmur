@@ -1,5 +1,18 @@
 # Murmur
 
+[![Watch Murmur for Mac in action. Type with your voice. Your API keys. No Murmur server.](docs/murmur-cover.jpg)](https://github.com/user-attachments/assets/58e2582d-6f36-412d-9e58-9325eadde353)
+
+**Bring your own API keys.** Murmur stores them on your Mac and streams audio directly to the transcription provider or gateway you choose. There’s no Murmur server in between.
+
+<details>
+<summary>▶ Watch the 32-second demo</summary>
+
+https://github.com/user-attachments/assets/58e2582d-6f36-412d-9e58-9325eadde353
+
+[Download the MP4](https://github.com/devxpy/murmur/raw/refs/heads/main/docs/murmur.mp4)
+
+</details>
+
 Hold **Left Option (⌥)** anywhere on macOS, speak, and watch a live transcript in a floating overlay. Let go and the text is pasted into the text field you were in when you pressed the key.
 
 **Output ▸** in the menu bar switches to Hindi output modes, done natively by **Sarvam Saaras v4**'s speech model: *Hinglish (Roman Script)* uses `mode=translit` ("Main office pahunchne wala hoon…") and *Translate Hindi to English* uses `mode=translate`. While either is on, dictation goes to Sarvam whatever model is picked; *As Spoken* uses the picked model. Needs `SARVAM_API_KEY` in Settings.
@@ -10,7 +23,7 @@ Hold **Left Option (⌥)** anywhere on macOS, speak, and watch a live transcript
 
 The push-to-talk key can be changed from the menu bar (**Push-to-Talk Key ▸**): one key (Left ⌥, the default, Right ⌥, Right ⌘, Right ⌃, Right ⇧, fn/🌐), two together (⌃⌥, ⌥⌘, ⌃⇧), or F13 / F18 / F19. Pressing another key while holding it cancels dictation, and the overlay only appears after 0.25 s, so shortcuts like ⌥← work without flashing it. Audio is captured from the moment the key goes down.
 
-Everything runs on your Mac. The only network call is the WebSocket to the speech-to-text model you pick under **Transcription Model ▸** in the menu bar:
+Choose a provider under **Transcription Model ▸** in the menu bar. Your Mac connects to it directly over WebSocket.
 
 | Model | Connection | Word timings | Notes |
 |---|---|---|---|
