@@ -1,0 +1,12 @@
+.build/
+build/
+.env
+*.xcodeproj
+.swiftpm/
+.DS_Store
+*.env
+.env.*
+*.pem
+*.p12
+*.sqlite
+*.wav
